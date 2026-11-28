@@ -200,7 +200,7 @@ Example configuration for forcing protocol to IPv4 only:
 | Key | Description |
 |-----|-------------|
 | `ssh_username` | account for target host user |
-| `ssh_password` | password for target host user | |
+| `ssh_password` | password for target host user |
 | `ssh_passphrase` | The purpose of the passphrase is usually to encrypt the private key. |
 | `ssh_key` | plain text of user private key |
 | `proxy_ssh_username` | account for user of proxy server |
@@ -219,9 +219,15 @@ Example configuration for forcing protocol to IPv4 only:
 | `password` | password for target host user |
 | `key` | plain text of user private key |
 | `key_path` | key path of user private key |
+| `passphrase` | passphrase used to decrypt the user private key |
+| `fingerprint` | fingerprint SHA256 of the host public key, default is to skip verification |
+| `sync` | run hosts one after another instead of in parallel |
 | `envs` | custom secrets which are made available in the script section |
 | `script` | execute commands on a remote server |
 | `script_stop` | stop script after first failure |
+| `allenvs` | pass all environment variables to the shell script |
+| `request_pty` | request a pseudo-terminal from the server |
+| `debug` | enable debug mode |
 | `timeout` | Timeout is the maximum amount of time for the ssh connection to establish, default is 30 seconds. |
 | `command_timeout` | Command timeout is the maximum amount of time for the execute commands, default is 10 minutes. |
 | `proxy_host` | proxy hostname or IP |
