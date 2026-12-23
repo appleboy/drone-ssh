@@ -1,6 +1,6 @@
 module github.com/appleboy/drone-ssh
 
-go 1.26.10
+go 1.26.12
 
 require (
 	github.com/appleboy/easyssh-proxy v1.5.4
